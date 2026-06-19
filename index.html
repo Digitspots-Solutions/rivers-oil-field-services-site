@@ -1,0 +1,1342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rivers Oil Field Services - Powering Nigeria's Energy Future with Excellence</title>
+    <meta name="description" content="Leading Nigerian oilfield services provider. NUPRC certified drilling, wellhead maintenance, pipeline integrity management across the Niger Delta.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Crimson+Pro:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --color-primary: #B45309;
+            --color-accent: #1E293B;
+            --color-bg: #0A0A0F;
+            --color-text: #E2E8F0;
+            --color-surface: #111118;
+            --font-display: 'Crimson Pro', serif;
+            --font-body: 'Inter', sans-serif;
+            --radius: 4px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--color-bg);
+            color: var(--color-text);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        /* Animations */
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-up {
+            animation: fadeUp 0.8s ease-out forwards;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(10, 10, 15, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(180, 83, 9, 0.2);
+        }
+
+        nav {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+
+        .logo {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--color-primary);
+            text-decoration: none;
+            letter-spacing: -0.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 40px;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--color-text);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--color-primary);
+        }
+
+        .cta-button {
+            background: var(--color-primary);
+            color: white;
+            padding: 12px 28px;
+            border-radius: var(--radius);
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            font-size: 0.95rem;
+        }
+
+        .cta-button:hover {
+            background: #D97706;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(180, 83, 9, 0.4);
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 6px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+        }
+
+        .hamburger span {
+            width: 28px;
+            height: 3px;
+            background: var(--color-primary);
+            border-radius: 2px;
+            transition: all 0.3s;
+        }
+
+        .mobile-menu {
+            display: none;
+            position: fixed;
+            top: 80px;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(10, 10, 15, 0.98);
+            backdrop-filter: blur(12px);
+            padding: 40px 24px;
+            transform: translateX(100%);
+            transition: transform 0.3s;
+        }
+
+        .mobile-menu.active {
+            transform: translateX(0);
+        }
+
+        .mobile-menu ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+        }
+
+        .mobile-menu a {
+            color: var(--color-text);
+            text-decoration: none;
+            font-size: 1.25rem;
+            font-weight: 500;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+        }
+
+        .hero-bg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(0.4);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 80px 24px;
+            width: 100%;
+        }
+
+        .hero h1 {
+            font-family: var(--font-display);
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            line-height: 1.1;
+            margin-bottom: 24px;
+            color: white;
+            max-width: 900px;
+        }
+
+        .hero-tagline {
+            font-size: clamp(1.125rem, 2vw, 1.5rem);
+            color: var(--color-primary);
+            font-weight: 600;
+            margin-bottom: 32px;
+            max-width: 700px;
+        }
+
+        .hero p {
+            font-size: 1.125rem;
+            line-height: 1.8;
+            margin-bottom: 40px;
+            max-width: 720px;
+            color: rgba(226, 232, 240, 0.95);
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            padding: 12px 28px;
+            border: 2px solid var(--color-primary);
+            border-radius: var(--radius);
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            font-size: 0.95rem;
+        }
+
+        .btn-secondary:hover {
+            background: var(--color-primary);
+            transform: translateY(-2px);
+        }
+
+        /* Section Styles */
+        section {
+            padding: 80px 24px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 64px;
+        }
+
+        .section-header h2 {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 4vw, 3rem);
+            margin-bottom: 16px;
+            color: white;
+        }
+
+        .section-header p {
+            font-size: 1.125rem;
+            max-width: 800px;
+            margin: 0 auto;
+            color: rgba(226, 232, 240, 0.85);
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 32px;
+            margin-top: 48px;
+        }
+
+        .service-card {
+            background: var(--color-surface);
+            border: 1px solid rgba(180, 83, 9, 0.15);
+            border-radius: 8px;
+            padding: 40px 32px;
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: var(--color-primary);
+            transform: scaleY(0);
+            transition: transform 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 40px rgba(180, 83, 9, 0.2);
+            border-color: var(--color-primary);
+        }
+
+        .service-card:hover::before {
+            transform: scaleY(1);
+        }
+
+        .service-icon {
+            width: 64px;
+            height: 64px;
+            background: rgba(180, 83, 9, 0.15);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+            font-size: 2rem;
+        }
+
+        .service-card h3 {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            margin-bottom: 16px;
+            color: white;
+        }
+
+        .service-card p {
+            color: rgba(226, 232, 240, 0.85);
+            line-height: 1.7;
+        }
+
+        /* Stats Section */
+        .stats-section {
+            background: var(--color-surface);
+            border-top: 1px solid rgba(180, 83, 9, 0.2);
+            border-bottom: 1px solid rgba(180, 83, 9, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stats-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0.08;
+        }
+
+        .stats-bg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 48px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-value {
+            font-family: var(--font-display);
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            color: var(--color-primary);
+            font-weight: 700;
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .stat-label {
+            font-size: 1.125rem;
+            color: rgba(226, 232, 240, 0.9);
+            font-weight: 500;
+        }
+
+        /* Capabilities Section */
+        .capabilities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 32px;
+            margin-top: 48px;
+        }
+
+        .capability-card {
+            background: linear-gradient(135deg, var(--color-surface) 0%, rgba(17, 17, 24, 0.6) 100%);
+            border: 1px solid rgba(180, 83, 9, 0.2);
+            border-radius: 8px;
+            padding: 32px;
+            transition: all 0.3s;
+        }
+
+        .capability-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 40px rgba(180, 83, 9, 0.25);
+            border-color: var(--color-primary);
+        }
+
+        .capability-number {
+            font-family: var(--font-display);
+            font-size: 3rem;
+            color: rgba(180, 83, 9, 0.3);
+            font-weight: 700;
+            line-height: 1;
+            margin-bottom: 16px;
+        }
+
+        .capability-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 12px;
+            color: white;
+        }
+
+        .capability-card p {
+            color: rgba(226, 232, 240, 0.85);
+        }
+
+        /* Certifications Section */
+        .certifications {
+            background: var(--color-accent);
+            padding: 64px 24px;
+            text-align: center;
+        }
+
+        .cert-badges {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin-top: 48px;
+        }
+
+        .cert-badge {
+            background: rgba(180, 83, 9, 0.1);
+            border: 2px solid var(--color-primary);
+            border-radius: 8px;
+            padding: 24px 32px;
+            font-weight: 600;
+            font-size: 1.125rem;
+            color: var(--color-primary);
+            transition: all 0.3s;
+        }
+
+        .cert-badge:hover {
+            background: rgba(180, 83, 9, 0.2);
+            transform: scale(1.05);
+        }
+
+        /* Projects Section */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+            gap: 32px;
+            margin-top: 48px;
+        }
+
+        .project-card {
+            background: var(--color-surface);
+            border-radius: 8px;
+            overflow: hidden;
+            transition: all 0.3s;
+            border: 1px solid rgba(180, 83, 9, 0.15);
+        }
+
+        .project-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 48px rgba(180, 83, 9, 0.3);
+        }
+
+        .project-image {
+            width: 100%;
+            height: 240px;
+            overflow: hidden;
+        }
+
+        .project-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+
+        .project-card:hover .project-image img {
+            transform: scale(1.1);
+        }
+
+        .project-content {
+            padding: 32px;
+        }
+
+        .project-tag {
+            display: inline-block;
+            background: rgba(180, 83, 9, 0.15);
+            color: var(--color-primary);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+
+        .project-card h3 {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+            color: white;
+        }
+
+        .project-card p {
+            color: rgba(226, 232, 240, 0.85);
+            margin-bottom: 20px;
+        }
+
+        .project-meta {
+            display: flex;
+            gap: 24px;
+            font-size: 0.9rem;
+            color: rgba(226, 232, 240, 0.7);
+        }
+
+        /* Safety Section */
+        .safety-split {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 64px;
+            align-items: center;
+        }
+
+        .safety-image {
+            border-radius: 8px;
+            overflow: hidden;
+            height: 500px;
+        }
+
+        .safety-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .safety-content h2 {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 4vw, 3rem);
+            margin-bottom: 24px;
+            color: white;
+        }
+
+        .safety-content p {
+            font-size: 1.0625rem;
+            line-height: 1.8;
+            margin-bottom: 24px;
+            color: rgba(226, 232, 240, 0.9);
+        }
+
+        .safety-features {
+            display: grid;
+            gap: 20px;
+            margin-top: 32px;
+        }
+
+        .safety-feature {
+            display: flex;
+            align-items: start;
+            gap: 16px;
+        }
+
+        .safety-feature-icon {
+            width: 32px;
+            height: 32px;
+            background: rgba(180, 83, 9, 0.15);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-primary);
+            flex-shrink: 0;
+            font-weight: 700;
+        }
+
+        .safety-feature p {
+            margin: 0;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: var(--color-surface);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 64px;
+            margin-top: 48px;
+        }
+
+        .contact-info h3 {
+            font-family: var(--font-display);
+            font-size: 1.75rem;
+            margin-bottom: 24px;
+            color: white;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: start;
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .contact-icon {
+            width: 48px;
+            height: 48px;
+            background: rgba(180, 83, 9, 0.15);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-primary);
+            font-size: 1.25rem;
+            flex-shrink: 0;
+        }
+
+        .contact-item-content h4 {
+            color: white;
+            margin-bottom: 4px;
+            font-size: 0.95rem;
+        }
+
+        .contact-item-content p {
+            color: rgba(226, 232, 240, 0.85);
+            font-size: 0.95rem;
+        }
+
+        .contact-item-content a {
+            color: var(--color-primary);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .contact-item-content a:hover {
+            color: #D97706;
+        }
+
+        .contact-form {
+            background: rgba(10, 10, 15, 0.6);
+            border: 1px solid rgba(180, 83, 9, 0.2);
+            border-radius: 8px;
+            padding: 40px;
+        }
+
+        .contact-form h3 {
+            font-family: var(--font-display);
+            font-size: 1.75rem;
+            margin-bottom: 32px;
+            color: white;
+        }
+
+        .form-group {
+            margin-bottom: 24px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: rgba(226, 232, 240, 0.9);
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 14px 16px;
+            background: rgba(17, 17, 24, 0.8);
+            border: 1px solid rgba(180, 83, 9, 0.3);
+            border-radius: var(--radius);
+            color: var(--color-text);
+            font-family: var(--font-body);
+            font-size: 1rem;
+            transition: all 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--color-primary);
+            background: rgba(17, 17, 24, 1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-submit {
+            width: 100%;
+            padding: 16px;
+            background: var(--color-primary);
+            color: white;
+            border: none;
+            border-radius: var(--radius);
+            font-size: 1.0625rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .form-submit:hover {
+            background: #D97706;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(180, 83, 9, 0.4);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--color-accent);
+            border-top: 1px solid rgba(180, 83, 9, 0.2);
+            padding: 64px 24px 32px;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 48px;
+            margin-bottom: 48px;
+        }
+
+        .footer-brand h3 {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            color: var(--color-primary);
+            margin-bottom: 16px;
+        }
+
+        .footer-brand p {
+            color: rgba(226, 232, 240, 0.7);
+            line-height: 1.7;
+            margin-bottom: 24px;
+        }
+
+        .footer-links h4 {
+            color: white;
+            margin-bottom: 16px;
+            font-size: 1.125rem;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: rgba(226, 232, 240, 0.7);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: var(--color-primary);
+        }
+
+        .footer-bottom {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding-top: 32px;
+            border-top: 1px solid rgba(180, 83, 9, 0.2);
+            text-align: center;
+            color: rgba(226, 232, 240, 0.6);
+            font-size: 0.9rem;
+        }
+
+        /* WhatsApp Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 32px;
+            right: 32px;
+            width: 60px;
+            height: 60px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 32px;
+            box-shadow: 0 4px 16px rgba(37, 211, 102, 0.4);
+            z-index: 999;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 24px rgba(37, 211, 102, 0.6);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            section {
+                padding: 48px 20px;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .mobile-menu {
+                display: block;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .hero-buttons .cta-button,
+            .hero-buttons .btn-secondary {
+                width: 100%;
+                text-align: center;
+            }
+
+            .services-grid,
+            .capabilities-grid,
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 32px;
+            }
+
+            .safety-split,
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .safety-image {
+                height: 300px;
+                order: -1;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .whatsapp-float {
+                width: 56px;
+                height: 56px;
+                bottom: 24px;
+                right: 24px;
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="#" class="logo">Rivers Oil Field Services</a>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#capabilities">Capabilities</a></li>
+                <li><a href="#safety">HSE</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#contact" class="cta-button">Request Quote</a></li>
+            </ul>
+            <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+        <div class="mobile-menu" id="mobileMenu">
+            <ul>
+                <li><a href="#services" onclick="toggleMenu()">Services</a></li>
+                <li><a href="#capabilities" onclick="toggleMenu()">Capabilities</a></li>
+                <li><a href="#safety" onclick="toggleMenu()">HSE</a></li>
+                <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+                <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+                <li><a href="#contact" class="cta-button" onclick="toggleMenu()">Request Quote</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero fade-up">
+        <div class="hero-bg">
+            <img src="https://images.pexels.com/photos/19768241/pexels-photo-19768241.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Offshore oil rig platform Nigeria" loading="eager">
+        </div>
+        <div class="hero-content">
+            <div class="hero-tagline">Powering Nigeria's Energy Future with Excellence</div>
+            <h1>Your Trusted Partner in Nigeria's Oil & Gas Sector</h1>
+            <p>Rivers Oil Field Services is your trusted partner in Nigeria's oil and gas sector. With decades of combined expertise and cutting-edge technology, we deliver world-class oilfield services across the Niger Delta and beyond. From drilling operations to maintenance and logistics, we ensure your operations run safely, efficiently, and profitably. Certified by NUPRC and committed to Nigerian Content development, we're not just service providers—we're nation builders.</p>
+            <div class="hero-buttons">
+                <a href="#services" class="cta-button">Learn More</a>
+                <a href="#contact" class="btn-secondary">Request Quote</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="fade-up">
+        <div class="section-header">
+            <h2>Our Core Services</h2>
+            <p>Rivers Oil Field Services provides comprehensive solutions tailored to the Nigerian oil and gas industry. Our drilling services encompass onshore and offshore operations with state-of-the-art rigs and experienced personnel.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">🛢️</div>
+                <h3>Drilling Services (Onshore & Offshore)</h3>
+                <p>State-of-the-art drilling operations across Nigeria's challenging terrains and deepwater environments. Our experienced crews operate advanced rigs meeting international safety and efficiency standards.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">⚙️</div>
+                <h3>Wellhead Maintenance & Workover</h3>
+                <p>Comprehensive wellhead maintenance and workover services to optimize production and extend asset life. Our technical teams ensure maximum uptime and operational efficiency.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🔧</div>
+                <h3>Pipeline Integrity Management</h3>
+                <p>Advanced pipeline inspection, maintenance, and integrity management solutions protecting your infrastructure investments and ensuring regulatory compliance.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🚛</div>
+                <h3>Equipment Rental & Logistics</h3>
+                <p>Comprehensive equipment rental and logistics solutions ensuring timely delivery to remote locations across the Niger Delta with specialized vessels and vehicles.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🛡️</div>
+                <h3>HSE Compliance & Training</h3>
+                <p>World-class health, safety, and environmental compliance programs with continuous training in BOSIET, HUET, and specialized safety certifications.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🏗️</div>
+                <h3>Fabrication & Engineering Solutions</h3>
+                <p>Custom fabrication services from our Port Harcourt facility producing wellheads, separators, and specialized equipment to exact client specifications.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section fade-up">
+        <div class="stats-bg">
+            <img src="https://images.pexels.com/photos/32529341/pexels-photo-32529341.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Oil and gas control room" loading="lazy">
+        </div>
+        <div class="section-header">
+            <h2>Our Track Record</h2>
+            <p>Numbers that demonstrate our commitment to excellence in Nigeria's oil and gas sector. With hundreds of successful projects delivered across the Niger Delta, Rivers Oil Field Services has established itself as a reliable partner for IOCs, indigenous producers, and service companies.</p>
+        </div>
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-value">15+</div>
+                <div class="stat-label">Years of Experience</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value">200+</div>
+                <div class="stat-label">Projects Completed</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value">Zero LTI</div>
+                <div class="stat-label">Safety Record</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value">98%</div>
+                <div class="stat-label">Nigerian Workforce</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Capabilities Section -->
+    <section id="capabilities" class="fade-up">
+        <div class="section-header">
+            <h2>Technical Capabilities</h2>
+            <p>Our technical capabilities span the entire upstream value chain. We operate advanced drilling rigs suitable for Nigeria's challenging terrain and deepwater environments.</p>
+        </div>
+        <div class="capabilities-grid">
+            <div class="capability-card">
+                <div class="capability-number">01</div>
+                <h3>Advanced Drilling Operations</h3>
+                <p>State-of-the-art drilling rigs and equipment suitable for onshore, swamp, and deepwater operations across Nigeria's diverse oil fields.</p>
+            </div>
+            <div class="capability-card">
+                <div class="capability-number">02</div>
+                <h3>Reservoir Engineering</h3>
+                <p>Expert reservoir management, production optimization, and enhanced oil recovery solutions maximizing field performance and asset value.</p>
+            </div>
+            <div class="capability-card">
+                <div class="capability-number">03</div>
+                <h3>Marine Operations</h3>
+                <p>Fleet of specialized vessels for offshore operations and personnel transfer ensuring safe and efficient project execution.</p>
+            </div>
+            <div class="capability-card">
+                <div class="capability-number">04</div>
+                <h3>Fabrication Facility</h3>
+                <p>Modern fabrication yard in Port Harcourt producing wellheads, separators, and custom equipment to international specifications.</p>
+            </div>
+            <div class="capability-card">
+                <div class="capability-number">05</div>
+                <h3>Quality Assurance</h3>
+                <p>Rigorous quality assurance processes and compliance with NUPRC regulations ensuring project excellence and regulatory adherence.</p>
+            </div>
+            <div class="capability-card">
+                <div class="capability-number">06</div>
+                <h3>Project Management</h3>
+                <p>Experienced project management teams delivering complex oilfield projects on time, within budget, and to specification.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="certifications fade-up">
+        <div class="section-header">
+            <h2>Industry Certifications</h2>
+            <p>Certified and compliant with Nigerian and international standards for oil and gas operations.</p>
+        </div>
+        <div class="cert-badges">
+            <div class="cert-badge">ISO 9001:2015</div>
+            <div class="cert-badge">ISO 45001</div>
+            <div class="cert-badge">NUPRC Licensed</div>
+            <div class="cert-badge">NCDMB Certified</div>
+            <div class="cert-badge">PETAN Member</div>
+            <div class="cert-badge">DPR Approved</div>
+        </div>
+    </section>
+
+    <!-- Safety Section -->
+    <section id="safety" class="fade-up">
+        <div class="safety-split">
+            <div class="safety-image">
+                <img src="https://images.pexels.com/photos/35082108/pexels-photo-35082108.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Oil workers safety training" loading="lazy">
+            </div>
+            <div class="safety-content">
+                <h2>Health, Safety & Environment</h2>
+                <p>At Rivers Oil Field Services, HSE is not negotiable—it's our operating philosophy. We maintain ISO 45001 certification and implement international best practices adapted to Nigerian conditions.</p>
+                <p>Our comprehensive safety management system includes rigorous training programs, regular audits, and emergency response protocols. We invest in continuous environmental monitoring and remediation to protect the Niger Delta ecosystem.</p>
+                <div class="safety-features">
+                    <div class="safety-feature">
+                        <div class="safety-feature-icon">✓</div>
+                        <p><strong>ISO 45001 Certified</strong> - International occupational health and safety management system</p>
+                    </div>
+                    <div class="safety-feature">
+                        <div class="safety-feature-icon">✓</div>
+                        <p><strong>Zero LTI Record</strong> - Consistent lost time injury-free performance across all operations</p>
+                    </div>
+                    <div class="safety-feature">
+                        <div class="safety-feature-icon">✓</div>
+                        <p><strong>Continuous Training</strong> - BOSIET, HUET, and specialized safety certifications for all personnel</p>
+                    </div>
+                    <div class="safety-feature">
+                        <div class="safety-feature-icon">✓</div>
+                        <p><strong>Environmental Protection</strong> - Proactive monitoring and remediation protecting Niger Delta ecosystem</p>
+                    </div>
+                    <div class="safety-feature">
+                        <div class="safety-feature-icon">✓</div>
+                        <p><strong>Emergency Response</strong> - 24/7 rapid response teams and comprehensive emergency protocols</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nigerian Content Section -->
+    <section class="fade-up">
+        <div class="section-header">
+            <h2>Nigerian Content Leadership</h2>
+            <p>As a proudly Nigerian company, we champion local content development in line with the Nigerian Oil and Gas Industry Content Development Act. We prioritize hiring and training Nigerian professionals, partnering with indigenous suppliers, and transferring technology to local communities.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">🎓</div>
+                <h3>Skills Development</h3>
+                <p>Our apprenticeship programs have trained over 500 young Nigerians in specialized oilfield skills, creating employment and building technical capacity.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🤝</div>
+                <h3>Local Partnerships</h3>
+                <p>Strategic partnerships with Nigerian universities for research and development, advancing indigenous technical capabilities.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🇳🇬</div>
+                <h3>98% Nigerian Workforce</h3>
+                <p>By choosing Rivers Oil Field Services, you're not just getting quality service—you're investing in Nigeria's energy independence and economic growth.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="fade-up">
+        <div class="section-header">
+            <h2>Project Excellence</h2>
+            <p>Rivers Oil Field Services has successfully delivered projects for major international oil companies, indigenous producers, and service contractors operating in Nigeria. Our client portfolio includes partnerships with leading names in Nigeria's upstream sector.</p>
+        </div>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="https://images.pexels.com/photos/37446471/pexels-photo-37446471.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Oil field equipment Nigeria" loading="lazy">
+                </div>
+                <div class="project-content">
+                    <span class="project-tag">Drilling Operations</span>
+                    <h3>Niger Delta Offshore Drilling Campaign</h3>
+                    <p>Successfully completed 12-well drilling program for major IOC client in challenging deepwater environment. Zero safety incidents, delivered ahead of schedule.</p>
+                    <div class="project-meta">
+                        <span>📍 Rivers State</span>
+                        <span>⏱️ 18 Months</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="https://images.pexels.com/photos/37198885/pexels-photo-37198885.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Pipeline infrastructure Nigeria" loading="lazy">
+                </div>
+                <div class="project-content">
+                    <span class="project-tag">Pipeline Integrity</span>
+                    <h3>Pipeline Rehabilitation Project</h3>
+                    <p>Comprehensive integrity assessment and rehabilitation of 45km pipeline network across Delta State. Enhanced flow assurance and eliminated leakage risks.</p>
+                    <div class="project-meta">
+                        <span>📍 Delta State</span>
+                        <span>⏱️ 10 Months</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="https://images.pexels.com/photos/32529341/pexels-photo-32529341.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Oil and gas facility" loading="lazy">
+                </div>
+                <div class="project-content">
+                    <span class="project-tag">Wellhead Maintenance</span>
+                    <h3>Production Optimization Program</h3>
+                    <p>Executed wellhead workover and production enhancement program increasing field output by 28% for indigenous producer client.</p>
+                    <div class="project-meta">
+                        <span>📍 Bayelsa State</span>
+                        <span>⏱️ 14 Months</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section fade-up">
+        <div class="section-header">
+            <h2>Partner With Us</h2>
+            <p>Ready to experience world-class oilfield services delivered with Nigerian expertise? Rivers Oil Field Services is your gateway to operational excellence in Nigeria's energy sector. Whether you're planning a new drilling campaign, need maintenance support, or require specialized technical services, our team is ready to deliver solutions that exceed expectations.</p>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h3>Get In Touch</h3>
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div class="contact-item-content">
+                        <h4>Office Location</h4>
+                        <p>16 Olu Obasanjo Road<br>Port Harcourt, Rivers State<br>Nigeria</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📞</div>
+                    <div class="contact-item-content">
+                        <h4>Phone</h4>
+                        <p><a href="tel:+2348031234581">+234 803 123 4581</a></p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">✉️</div>
+                    <div class="contact-item-content">
+                        <h4>Email</h4>
+                        <p><a href="mailto:info@rivers-oil-field-services.ng">info@rivers-oil-field-services.ng</a></p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">💬</div>
+                    <div class="contact-item-content">
+                        <h4>WhatsApp</h4>
+                        <p><a href="https://wa.me/2348031234581" target="_blank">Chat with us on WhatsApp</a></p>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form">
+                <h3>Request For Quotation</h3>
+                <form>
+                    <div class="form-group">
+                        <label for="company">Company Name *</label>
+                        <input type="text" id="company" name="company" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="name">Contact Person *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Service Required *</label>
+                        <select id="service" name="service" required>
+                            <option value="">Select a service</option>
+                            <option value="drilling">Drilling Services</option>
+                            <option value="wellhead">Wellhead Maintenance</option>
+                            <option value="pipeline">Pipeline Integrity</option>
+                            <option value="equipment">Equipment Rental</option>
+                            <option value="hse">HSE Training</option>
+                            <option value="fabrication">Fabrication Services</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Project Details *</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="form-submit">Submit Request</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>Rivers Oil Field Services</h3>
+                <p>Powering Nigeria's Energy Future with Excellence. Leading indigenous oilfield services provider delivering world-class solutions across the Niger Delta and beyond.</p>
+                <p style="font-size: 0.875rem; margin-top: 16px;">Rivers Oil Field Services Limited - RC 1234567<br>Licensed by Nigerian Upstream Petroleum Regulatory Commission (NUPRC)<br>Member of Petroleum Technology Association of Nigeria (PETAN)</p>
+            </div>
+            <div class="footer-links">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#services">Drilling Operations</a></li>
+                    <li><a href="#services">Wellhead Maintenance</a></li>
+                    <li><a href="#services">Pipeline Integrity</a></li>
+                    <li><a href="#services">Equipment Rental</a></li>
+                    <li><a href="#services">HSE Training</a></li>
+                    <li><a href="#services">Fabrication</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#capabilities">Capabilities</a></li>
+                    <li><a href="#safety">HSE Policy</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Careers</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="tel:+2348031234581">+234 803 123 4581</a></li>
+                    <li><a href="mailto:info@rivers-oil-field-services.ng">info@rivers-oil-field-services.ng</a></li>
+                    <li>16 Olu Obasanjo Road<br>Port Harcourt, Rivers State</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Rivers Oil Field Services · All rights reserved · Committed to Nigerian Content Development and HSE Excellence</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/2348031234581" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="32" height="32">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </a>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('active');
+        }
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const menu = document.getElementById('mobileMenu');
+            const hamburger = document.querySelector('.hamburger');
+            
+            if (!menu.contains(event.target) && !hamburger.contains(event.target)) {
+                menu.classList.remove('active');
+            }
+        });
+
+        // Smooth scroll offset for sticky header
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const offset = 80;
+                    const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - offset;
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Form submission handler
+        document.querySelector('.contact-form form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your inquiry! Our team will respond within 24 hours.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
